@@ -4,13 +4,15 @@ export const About = () => {
   const frontendSkills = [
     "React",
     "Typescript",
-    "TailwindCSS",
-    "Bootstrap",
     "JavaScript",
     "HTML",
     "CSS",
+    "c",
+    "c++",
+    "Daisy UI",
+    "GitHub"
   ];
-  const backendSkills = ["Node.js", "MongoDB", "express js"];
+  const backendSkills = ["Node.js", "MongoDB", "express js", "MySQL", "Microsoft SQL Server", "REST APIs", "Postman", "Linux"];
   return (
     <section
       id="about"
