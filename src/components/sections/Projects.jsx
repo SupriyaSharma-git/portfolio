@@ -15,33 +15,41 @@ const Projects = () => {
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
             <div className="p-6 rounded-xl border border-white/10 hover:translate-y-1 hover:border-blue-500/30 hover:shadow-[0_2px_8px_rgba(59,130,246,0.2)] transition">
               <h3 className="text-xl font-bold mb-2">
-                Taskify – Task Management Web App{" "}
+                InterviewIQ – AI Interview Simulation Platform{" "}
               </h3>
               <p className="text-gray-300 mb-4">
-                Designed and developed a task management application with three
-                intuitive sections: To Do, Doing, and Done, enabling users to
-                organize tasks efficiently. Implemented a dropdown selector next
-                to the input bar, allowing users to categorize tasks directly
-                into the desired section. Added task editing functionality for
-                seamless updates and modifications. Integrated a
-                language/framework selector button so users can specify the
-                required technology (e.g., React.js, HTML, CSS) for each task.
-                Focused on delivering a clean, responsive interface with dynamic
-                interactivity to enhance productivity and user experience.
+                Developed a full‑stack platform enabling users to seamlessly
+                create accounts, authenticate via Google (Firebase OAuth),
+                upload resumes, and engage in role‑based interview simulations.
+                Integrated OpenRouter AI to enable dynamic interview
+                simulations, resume‑driven skill extraction, and automated
+                evaluation of candidate responses. Designed a performance
+                analytics dashboard using Recharts for trend graphs and
+                react‑circular‑progressbar for score indicators, with reports
+                downloadable in PDF format via jsPDF + jspdf‑autotable.
+                Implemented MongoDB Atlas for secure storage of user data and
+                interview history, and added a flexible pricing system with
+                Razorpay payment gateway for purchasing credits across Free,
+                Starter, and Pro plans. Enhanced UI/UX through responsive
+                design, interactive animations with Framer Motion, intuitive
+                iconography via React Icons, and robust state management with
+                Redux supported by Axios for efficient API communication.
               </p>
               <div>
-                {["HTML", "CSS", "Javascript"].map((tech, key) => (
-                  <span
-                    key={key}
-                    className="bg-blue-500/10 text-blue-500 py-1 px-3 rounded-full text-sm hover:bg-blue-500/20 hover:shadow-[0_2px_8px_rgba(59,130,246,0.1)] transition-all"
-                  >
-                    {tech}
-                  </span>
-                ))}
+                {["MongoDB", "Express.js", "React", "Node.js"].map(
+                  (tech, key) => (
+                    <span
+                      key={key}
+                      className="bg-blue-500/10 text-blue-500 py-1 px-3 rounded-full text-sm hover:bg-blue-500/20 hover:shadow-[0_2px_8px_rgba(59,130,246,0.1)] transition-all"
+                    >
+                      {tech}
+                    </span>
+                  ),
+                )}
               </div>
               <div className="flex justify-between ite">
                 <a
-                  href="#"
+                  href="https://github.com/SupriyaSharma-git/interviewIQ"
                   className="text-blue-400 hover:text-blue-300 transition-colors my-4"
                 >
                   {" "}
@@ -50,46 +58,24 @@ const Projects = () => {
               </div>
             </div>
             <div className="p-6 rounded-xl border border-white/10 hover:translate-y-1 hover:border-blue-500/30 hover:shadow-[0_2px_8px_rgba(59,130,246,0.2)] transition">
-              <h3 className="text-xl font-bold mb-2">Tic Tac Toe Game</h3>
+              <h3 className="text-xl font-bold mb-2">
+                GenUI – AI Component Generator
+              </h3>
               <p className="text-gray-300 mb-4">
-                During my internship at prodigy, I developed a Tic-Tac-Toe web
-                application to enhance my understanding of front-end development
-                and game logic implementation. This interactive project allows
-                users to engage in real-time gameplay, either competing against
-                each other or against an AI opponent, making it both fun and
-                educational.
+                Developed an AI‑powered front‑end platform that generates clean,
+                responsive UI components by leveraging Google GenAI (Gemini API)
+                based on user prompts and selected frameworks. Integrated Monaco
+                Editor to provide an in‑browser coding environment with syntax
+                highlighting, tabbed views, and real‑time editing for generated
+                code. Implemented productivity features including code copy,
+                file download, live preview, and full‑screen rendering to
+                streamline developer workflows. Enhanced UI/UX with responsive
+                layouts, interactive elements via React‑Select, iconography
+                through React Icons, and smooth feedback using Toastify
+                notifications and ClipLoader spinners.
               </p>
               <div>
-                {["HTML", "CSS", "Javascript"].map((tech, key) => (
-                  <span
-                    key={key}
-                    className="bg-blue-500/10 text-blue-500 py-1 px-3 rounded-full text-sm hover:bg-blue-500/20 hover:shadow-[0_2px_8px_rgba(59,130,246,0.1)] transition-all"
-                  >
-                    {tech}
-                  </span>
-                ))}
-              </div>
-              <div className="flex justify-between ite">
-                <a
-                  href="#"
-                  className="text-blue-400 hover:text-blue-300 transition-colors my-4"
-                >
-                  {" "}
-                  View Peoject ➡️
-                </a>
-              </div>
-            </div>
-            <div className="p-6 rounded-xl border border-white/10 hover:translate-y-1 hover:border-blue-500/30 hover:shadow-[0_2px_8px_rgba(59,130,246,0.2)] transition">
-              <h3 className="text-xl font-bold mb-2">Weather App</h3>
-              <p className="text-gray-300 mb-4">
-                During my internship, I developed a weather dashboard web
-                application that fetches live weather data from an external API
-                based on the user's location or their inputted city name. This
-                project allowed me to work with API requests, handle dynamic
-                data updates, and optimize UI for real-time weather display.
-              </p>
-              <div>
-                {["HTML", "CSS", "Javascript"].map((tech, key) => (
+                {["React", "Google GenAI"].map((tech, key) => (
                   <span
                     key={key}
                     className="bg-blue-500/10 text-blue-500 py-1 px-3 rounded-full text-sm hover:bg-blue-500/20 hover:shadow-[0_2px_8px_rgba(59,130,246,0.1)] transition-all"
