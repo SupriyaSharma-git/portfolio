@@ -8,7 +8,7 @@ const Projects = () => {
     >
       <RevealOnScroll>
         <div className="max-w-5xl mx-auto px-4">
-          <h2 className="text-3xl font-bold mb-8 bg-gradient-to-r from-blue-500 to-cyan-400 bg-clip-text text-transparent text-center">
+          <h2 className="text-3xl font-bold mb-8 bg-gradient-to-r from-blue-500 to-cyan-400 bg-clip-text text-center text-sky-600">
             {" "}
             Featured Projects
           </h2>
@@ -86,7 +86,7 @@ const Projects = () => {
               </div>
               <div className="flex justify-between ite">
                 <a
-                  href="#"
+                  href="https://github.com/SupriyaSharma-git/flexiui-ai"
                   className="text-blue-400 hover:text-blue-300 transition-colors my-4"
                 >
                   {" "}

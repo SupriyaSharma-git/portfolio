@@ -8,8 +8,8 @@ export const Home = () => {
     >
       <RevealOnScroll>
       <div className="text-center z-10 px-4">
-        <h1 className="text-5xl md:text-7xl font-bold mb-6 bg-gradient-to-r from-blue-500 to-cyan-400 leading-righ bg-clip-text text-transparent">
-          Hi, I'm Supriya Sharma
+        <h1 className="text-5xl md:text-7xl font-bold mb-6 bg-gradient-to-r from-blue-500 to-cyan-400 leading-tight bg-clip-text text-sky-600">
+          Hi, I'm Supriya Sharma 
         </h1>
         <p className="text-gray-400 text-lg mb-8 max-w-lg mx-auto">
           I am a passionate full‑stack MERN developer dedicated to building scalable, user‑friendly web applications. With expertise in MongoDB, Express.js, React, and Node.js, I transform ideas into robust, visually compelling, and highly functional solutions. My focus is on crafting seamless user experiences while ensuring efficient backend architecture and secure integrations.

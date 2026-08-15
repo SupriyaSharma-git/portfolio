@@ -4,7 +4,7 @@ import emailjs from "emailjs-com";
 
 const Contact = () => {
   const [formData, setFormdata] = useState({
-    nmae: "",
+    name: "",
     email: "",
     message: "",
   });
@@ -15,7 +15,7 @@ const Contact = () => {
       .sendForm(import.meta.env.VITE_SERVICE_ID, import.meta.env.VITE_TEMPLATE_ID, e.target, import.meta.env.VITE_PUBLIC_KEY)
       .then((res) => {
         alert("Message Send");
-        setFormdata({nmae: "", email: "", message: ""})
+        setFormdata({name: "", email: "", message: ""})
       })
       .catch(() => alert("Some Error Occured"));
   };
@@ -27,7 +27,7 @@ const Contact = () => {
     >
       <RevealOnScroll>
         <div className="px-4 w-150">
-          <h2 className="text-3xl font-bold mb-8 bg-gradient-to-r from-blue-500 to-cyan-400 bg-clip-text text-transparent text-center">
+          <h2 className="text-3xl font-bold mb-8 bg-gradient-to-r from-blue-500 to-cyan-400 bg-clip-text text-center text-sky-600">
             Get In Touch
           </h2>
           <form action="" className="space-y-6" onSubmit={handleSubmit}>
@@ -41,7 +41,7 @@ const Contact = () => {
                 className="w-full bg-white/5 border border-white/10 rounded px-4 py-3 text-white transition focus:outline-none focus:border-blue-500 focus:bg-blue-500/5"
                 placeholder="Name..."
                 onChange={(e) =>
-                  setFormdata({ ...formData, nmae: e.target.value })
+                  setFormdata({ ...formData, name: e.target.value })
                 }
               />
             </div>

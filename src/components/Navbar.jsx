@@ -21,7 +21,7 @@ export const Navbar = ({menuOpen,setMenuOpen}) => {
                 <a href="#home" className="text-gray-300 hover:text-white transition-colors">
                   {" "}
                   Home{" "}
-                </a>
+                </a>  
                 <a href="#about" className="text-gray-300 hover:text-white transition-colors">
                   {" "}
                   About{" "}
